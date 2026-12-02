@@ -1,0 +1,6 @@
+{
+  "name": "Meridian Auto Desk",
+  "description": "Dealership sales operations platform with live inventory tracking, interactive deal desking calculator, 24/7 AI BDC chat simulator, and Schema.org Vehicle JSON-LD generator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
